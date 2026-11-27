@@ -1,0 +1,2326 @@
+{
+  "config": {
+    "argv": [
+      "/Users/asjadahmedkhan/.nvm/versions/node/v24.18.0/bin/node",
+      "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/node_modules/.bin/playwright",
+      "test",
+      "tests/save-draft.spec.ts",
+      "--repeat-each=50",
+      "--retries=0",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/playwright.config.ts",
+    "rootDir": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results",
+        "repeatEach": 50,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 4,
+    "webServer": {
+      "command": "node server.mjs",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": true
+    }
+  },
+  "suites": [
+    {
+      "title": "save-draft.spec.ts",
+      "file": "save-draft.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1014,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:26.037Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-cf120f7449e1fa2e0fbc",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 1285,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:26.039Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-924b00f152d049ba36b5",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1023,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:26.042Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-ee7b21012658957d49c4",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 864,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:26.026Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-36de7caecbb685ca4ba3",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 330,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:27.598Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-9a04c915f7c53f70261e",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 969,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:27.843Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-d66d0551afca7b9342c0",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 1151,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:27.864Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat6/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-722c08c0600f08e323ef",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 815,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:28.190Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-a89e73cb29f2d38aa55b",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 713,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:28.550Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-e525514bb9aceed68c3f",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 674,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:29.380Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-594d92eac50a5663f11e",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 1287,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:29.582Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat10/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-ce29cf45055ff6b57cdb",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 268,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:29.643Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-53d0f954b2bbc0f6f447",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 337,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:30.091Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-83d418f727761ea31e09",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 1209,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:30.639Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat13/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-3c82eedd1865005b888a",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 14,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1123,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:30.724Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-2429621976d1709567a1",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 1203,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:31.404Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat15/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-16e37a0ad73594f1155d",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 16,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 851,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:31.816Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-02cf6e59ef6efe7a7767",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 17,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 1185,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:32.507Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat17/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-fb66762b2d7932748677",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 18,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 458,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:32.548Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-fad10598213fa7ade4ec",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 19,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 511,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:33.306Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-1dad848373741a3d4b3a",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 20,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 1343,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:33.366Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat20/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-df0e22090f5fe15968bf",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 21,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1065,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:33.942Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-4b28af960cdfa5544626",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 22,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1041,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:34.589Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-f2d3dcff8e369cf57527",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 23,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 630,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:34.723Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-fa5ee701115a2790503c",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 24,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 985,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:35.610Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-b91842efaa3b0ffa98b4",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 25,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 888,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:35.705Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-17f7a9bd2dfc53036c96",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 1161,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:36.355Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat26/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-5d5bed3378fde2e6938d",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 27,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 882,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:36.396Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-4cbdd09e69011baf5286",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 28,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 1135,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:37.124Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat28/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-373b39947c4befc4fb5b",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 29,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 451,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:37.199Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-441cb19660fea13b6b0b",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 30,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 245,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:37.875Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-4606cc2ef09022a56a8b",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 31,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 1158,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:38.155Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat31/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-7b89a3329514f056f2bc",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 32,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 872,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:38.394Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-fe8397a01a3cc6b982c9",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 33,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 965,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:38.915Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-2d2b7216c55316089e2a",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 34,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 849,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:38.983Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-d8c4809b08764144bf1c",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 35,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 227,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:39.879Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-00f8a5e75be68f5eb0d0",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 36,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 1150,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:39.924Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat36/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-bed3d83a96c011275e26",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 37,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 1205,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:40.581Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat37/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-b0249be11e49c3114ed3",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 38,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1010,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:40.627Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-02aeeed349d6b396778b",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 39,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1115,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:40.824Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat39/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-24d110df38fe8f0c64c0",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 40,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 724,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:41.612Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-7746307d3820244355ef",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 41,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1062,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:42.223Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-f1bf580da3e4fc6f3434",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 42,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 786,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:42.449Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-b9383a5585e4f42a1ee7",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 43,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 733,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:42.866Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-7ec9d61b7082135a21b0",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 44,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 920,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:43.095Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-81ee015406975bae4667",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 45,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 1188,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:43.822Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat45/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-fa5849ab04fb6efce460",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 46,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 1174,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:43.857Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat46/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-a2da5acf310f85431f2b",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 47,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1111,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:44.337Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat47/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-df32f9facfed79f8e51d",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 48,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 1103,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:44.671Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat48/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-610e2c2830670250fc24",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "save draft shows confirmation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 49,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 1106,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41",
+                    "location": {
+                      "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                      "column": 41,
+                      "line": 4
+                    },
+                    "snippet": "  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                        "column": 41,
+                        "line": 4
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#status')\nExpected: \u001b[32m\"Saved\"\u001b[39m\nTimeout: 1000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#status') with timeout 1000ms\u001b[22m\n\u001b[2m  - waiting for locator('#status')\u001b[22m\n\n\n  2 | test('save draft shows confirmation', async ({ page }) => {\n  3 |   await page.goto('/flaky');\n> 4 |   await expect(page.locator('#status')).toHaveText('Saved', { timeout: 1000 });\n    |                                         ^\n  5 | });\n  6 |\n    at /Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts:4:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:03:45.574Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/test-results/save-draft-save-draft-shows-confirmation-repeat49/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/asjadahmedkhan/Desktop/e2e-capacity-demo/tests/save-draft.spec.ts",
+                    "column": 41,
+                    "line": 4
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3b5532938cb3c2c68aef-dc8ec0da24f2ecfcab18",
+          "file": "save-draft.spec.ts",
+          "line": 2,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-27T09:03:25.340Z",
+    "duration": 21527.509000000002,
+    "expected": 32,
+    "skipped": 0,
+    "unexpected": 18,
+    "flaky": 0
+  }
+}

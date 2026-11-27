@@ -1,0 +1,15 @@
+{
+  "name": "e2e-capacity-demo",
+  "version": "1.0.0",
+  "description": "Demo suite: Playwright workers and shards vs an unstable test",
+  "scripts": {
+    "test": "playwright test",
+    "bench": "node scripts/run-all.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  },
+  "private": true
+}
